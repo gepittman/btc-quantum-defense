@@ -1,8 +1,8 @@
 # Bitcoin Quantum Defense Plan (Draft Proposal)
 
-Dec 6, 2026 · Author: GEPITTMAN
+Dec 6, 2026 · Author: gepittman
 
-> **Status:** draft for peer review, not a BIP. Written by GEPITTMAN with AI assistance (Claude) and reviewed and revised by the author. It builds on BIP-360, BIP-361 and existing mailing-list designs, which are credited in Section 9. Draft specs: [SPECS.md](SPECS.md). Prototype: [qdefense_proto.py](qdefense_proto.py). Criticism welcome.
+> **Status:** draft for peer review, not a BIP. Written by gepittman with AI assistance (Claude) and reviewed and revised by the author. It builds on BIP-360, BIP-361 and existing mailing-list designs, which are credited in Section 9. Draft specs: [SPECS.md](SPECS.md). Prototype: [qdefense_proto.py](qdefense_proto.py). Criticism welcome.
 
 ## 1. Summary
 
