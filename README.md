@@ -53,7 +53,7 @@ Criticism is the point of publishing this. Please open an issue, or reply in the
 
 ## Disclosure
 
-This draft was written by GEPITTMAN with AI assistance (Claude, by Anthropic) and reviewed and revised by the author. Any errors are the author's responsibility to fix. Please point them out.
+This draft was written by gepittman with AI assistance (Claude, by Anthropic) and reviewed and revised by the author. Any errors are the author's responsibility to fix. Please point them out.
 
 ## License
 
