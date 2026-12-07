@@ -1,0 +1,80 @@
+{
+  "_note": "Draft test vectors for discussion. Not consensus-reviewed.",
+  "canary": {
+    "H": "50929b74c1a04954b78b4b6035e97a5e078a5a0f28ec96d547bfee9ace803ac0",
+    "derived": [
+      "50929b74c1a04954b78b4b6035e97a5e078a5a0f28ec96d547bfee9ace803ac0",
+      "9f5c6cacb44d20284adf11bfd88b6df565be920ec31520a14ed28df6b17007cd",
+      "971b7bf5f8f3b44a13a507746e339585514350a5defb15f33fac32fcd11912da"
+    ],
+    "test_mode": {
+      "test_canary_pubkey": "36b0e8d32cfbd5cf92dd88819650f43d0b84762f1fd9d553f77c38fcb1b56c40",
+      "sighash": "f7afac4ab84c268deca7407eeddc78cdeeec205ebca68569d6a27d56856d5b0f",
+      "vectors": [
+        {
+          "pubkey": "36b0e8d32cfbd5cf92dd88819650f43d0b84762f1fd9d553f77c38fcb1b56c40",
+          "sig": "12a40df13f6c1bacf1aa786c19b30ddf46cccaf5059cf091f4a0597c9a221cf9d7eaf1bd79506617015e1f3a083f7725aaa1d2f6198c7d70ebe0b471ea9a3fc8",
+          "triggers": true
+        },
+        {
+          "pubkey": "36b0e8d32cfbd5cf92dd88819650f43d0b84762f1fd9d553f77c38fcb1b56c40",
+          "sig": "12a40df13f6c1bacf1aa786c19b30ddf46cccaf5059cf091f4a0597c9a221cf9d7eaf1bd79506617015e1f3a083f7725aaa1d2f6198c7d70ebe0b471ea9a3fc9",
+          "triggers": false
+        },
+        {
+          "pubkey": "9f6b5d5584d1f7b76971004514dcd28b64b8cef4a20d5ebbcf536d91a32a9aba",
+          "sig": "5a622299a258db2e60dc58c17a4ad098f5069ad73851d6aaa7849dd02ef53203f9a9005b13649b373891df8da801771d1441a2f5b1642c58ca43a64fe698409b",
+          "triggers": false
+        }
+      ]
+    }
+  },
+  "rescue_ticket": {
+    "anchor_height": 900000,
+    "tripwire_height": 950000,
+    "merkle_root": "df55ccad9a54ddaf3374d7763f0e93e6c92309b71e338cd1f804ace997d73dac",
+    "anchor_script": "6a2452534354df55ccad9a54ddaf3374d7763f0e93e6c92309b71e338cd1f804ace997d73dac",
+    "leaves": [
+      {
+        "name": "alice",
+        "legacy_spk": "5120a919d8145bdc40a17543b27b846ca7d453a48f03fc247f3fbfe9ad4e477cd086",
+        "pq_key_commitment": "8427697fd9f5b3b2af87d72858e005fb6b5d605c9695029810ec1e0fba9da528",
+        "cert_sig": "ac019a1480c84beda12d450ae378efe542558b364030e7e0f54c9472350ad30a72aa47ad999a975a0e57311946813e9598aa904f9a45c853b18c851eeb7f7bf6",
+        "salt": "ee9eb9a2dc5be99bffb45912dd3ce4330c802025d94bd82400078708bf255a8e",
+        "leaf": "36ca2c731c54b3fdaa62822f9e98aba128e7de8e087bfd43fac13137dd17e647",
+        "merkle_path": [
+          "1bb52d72bd2ca0c7fd83b8aa1f330c5140aa05dcbe1044254c4323f4801767bb",
+          "1ff887738b5f87bf1948a4a27824a40565f31c251ec04db73607934d9cd28615"
+        ]
+      },
+      {
+        "name": "bob",
+        "legacy_spk": "51203d6059b7f3fe80b68f7f6079425d24b0ae3842a33893d126d8253c6d30c9e1e9",
+        "pq_key_commitment": "38b64dbf85989fec6e33e987ca7e3bf96b2c985eeade00e954f216466a7c3bf4",
+        "cert_sig": "ed459e5e1d63445bc6f97769aef516f1dc2fc351918589aa1df187e3d7ee4e1e0d5d0985ecf2c4ee1803979a1ee86b605532b37f8521491e50b815fb1577a01c",
+        "salt": "a7f3393f4aea5ed9faf996e25b46f3cefd7d08b56d3467ac79b6841db3d37b2c",
+        "leaf": "1bb52d72bd2ca0c7fd83b8aa1f330c5140aa05dcbe1044254c4323f4801767bb",
+        "merkle_path": [
+          "36ca2c731c54b3fdaa62822f9e98aba128e7de8e087bfd43fac13137dd17e647",
+          "1ff887738b5f87bf1948a4a27824a40565f31c251ec04db73607934d9cd28615"
+        ]
+      },
+      {
+        "name": "carol",
+        "legacy_spk": "51201bc5e499144e156db3b2c91296ba7ca143b666dd464b9006fdf104c6bfbb69d0",
+        "pq_key_commitment": "1fc4a58a2dce05d96bf8734dfbcc9ef62bc6d0882f5ad4edf2d24c7136a7c317",
+        "cert_sig": "1d5acdbba4f4f92063d8aabf64a48ba7800bf59f90f9720d0a3eded8677a22192f55ecb9b8bd9d45f0c5807c77386ca9a9986fa2d67ccabba0260f9fcf01d631",
+        "salt": "082272abd171392ed25d27a902e76a7b59b3a49ac19c194af5277650f7e50239",
+        "leaf": "1ff887738b5f87bf1948a4a27824a40565f31c251ec04db73607934d9cd28615",
+        "merkle_path": [
+          "18b4e1e133629f013cd83b45a4f607776e2961bf66d390afe857d0781bf3849a"
+        ]
+      }
+    ],
+    "rescue_example": {
+      "sighash": "1fd4c984f581ba5d277b44b88c40079fccd980c4cf8e0edb732c2c22fee504af",
+      "pq_sig_sha256": "9cebe2038348dc9326ab18be4c9d9e6d36313ad217be4a0172605cfc44565232",
+      "expected": "valid"
+    }
+  }
+}
